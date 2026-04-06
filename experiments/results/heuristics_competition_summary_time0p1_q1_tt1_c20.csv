@@ -1,0 +1,5 @@
+heuristic,wins,losses,draws,score,experiment,use_quiescence,use_tt,time_limit_s,num_configs
+H1,52,14,54,210,heuristics_competition,1,1,0.1,20
+H2,49,16,55,202,heuristics_competition,1,1,0.1,20
+H3,25,47,48,123,heuristics_competition,1,1,0.1,20
+H4,15,64,41,86,heuristics_competition,1,1,0.1,20

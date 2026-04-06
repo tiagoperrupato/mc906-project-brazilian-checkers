@@ -1,0 +1,241 @@
+game,config,matchup,white,black,winner_heuristic,result,total_moves,white_avg_nodes,black_avg_nodes,white_avg_depth,black_avg_depth,white_avg_time_ms,black_avg_time_ms,white_q_nodes,black_q_nodes,white_tt_hits,black_tt_hits,white_tt_cutoffs,black_tt_cutoffs,elapsed_s,experiment,use_quiescence,use_tt,time_limit_s,num_configs
+1,"Standard (12 men, 0 kings)",H1 vs H2,H1,H2,H2,Black wins,62,1225.0,957.1,4.52,3.68,77.5,71.0,26670,24088,8560,5366,1758,1077,4.6,heuristics_competition,1,1,0.1,20
+2,"Standard (12 men, 0 kings)",H1 vs H2,H2,H1,H2,White wins,53,930.7,1275.9,4.22,8.92,61.9,71.9,16714,18171,6806,10793,1953,2390,3.5,heuristics_competition,1,1,0.1,20
+3,"Standard (12 men, 0 kings)",H1 vs H3,H1,H3,Draw,Draw,115,1477.0,869.2,4.79,4.32,86.2,93.1,65571,34464,18937,10291,5404,3020,10.3,heuristics_competition,1,1,0.1,20
+4,"Standard (12 men, 0 kings)",H1 vs H3,H3,H1,H1,Black wins,42,429.5,757.1,5.38,3.29,62.5,53.9,7027,12435,1626,3416,221,624,2.4,heuristics_competition,1,1,0.1,20
+5,"Standard (12 men, 0 kings)",H1 vs H4,H1,H4,Draw,Draw,113,1636.1,506.4,5.63,3.62,87.8,87.6,49303,21016,34912,6461,14503,2431,9.9,heuristics_competition,1,1,0.1,20
+6,"Standard (12 men, 0 kings)",H1 vs H4,H4,H1,H1,Black wins,62,322.5,1063.4,3.03,4.42,74.3,70.9,8524,24511,1503,7500,187,1690,4.5,heuristics_competition,1,1,0.1,20
+7,"Standard (12 men, 0 kings)",H2 vs H3,H2,H3,H3,Black wins,52,1123.9,523.8,6.12,3.15,70.1,62.6,18492,10319,7273,2638,1380,514,3.5,heuristics_competition,1,1,0.1,20
+8,"Standard (12 men, 0 kings)",H2 vs H3,H3,H2,Draw,Draw,100,631.7,1137.4,3.7,3.92,90.1,88.1,28261,52415,3437,7669,364,1443,8.9,heuristics_competition,1,1,0.1,20
+9,"Standard (12 men, 0 kings)",H2 vs H4,H2,H4,H2,White wins,61,864.6,359.5,3.97,4.93,69.1,74.1,22204,8156,5215,1758,858,223,4.4,heuristics_competition,1,1,0.1,20
+10,"Standard (12 men, 0 kings)",H2 vs H4,H4,H2,H2,Black wins,64,284.8,922.8,4.03,3.44,78.7,73.8,9129,26712,796,4198,27,902,4.9,heuristics_competition,1,1,0.1,20
+11,"Standard (12 men, 0 kings)",H3 vs H4,H3,H4,Draw,Draw,100,723.1,407.4,3.72,3.12,90.1,88.1,29253,18653,6979,2640,2470,545,8.9,heuristics_competition,1,1,0.1,20
+12,"Standard (12 men, 0 kings)",H3 vs H4,H4,H3,H3,Black wins,54,347.0,422.0,5.56,2.63,71.6,66.7,6348,10683,2236,1436,318,268,3.7,heuristics_competition,1,1,0.1,20
+13,"Random (2 men, 2 kings)",H1 vs H2,H1,H2,Draw,Draw,56,1452.4,1885.0,3.61,4.61,92.9,100.0,36717,36700,5938,9142,2573,3897,5.4,heuristics_competition,1,1,0.1,20
+14,"Random (2 men, 2 kings)",H1 vs H2,H2,H1,Draw,Draw,50,1400.2,2427.9,3.36,4.8,92.1,96.0,31670,43003,4427,8961,2044,3355,4.7,heuristics_competition,1,1,0.1,20
+15,"Random (2 men, 2 kings)",H1 vs H3,H1,H3,H1,White wins,23,1044.1,673.6,3.0,3.27,72.1,91.0,11463,6547,1712,738,802,122,1.9,heuristics_competition,1,1,0.1,20
+16,"Random (2 men, 2 kings)",H1 vs H3,H3,H1,Draw,Draw,58,1144.3,2005.1,5.21,6.72,93.1,100.0,17410,24867,13587,27817,6493,13854,5.6,heuristics_competition,1,1,0.1,20
+17,"Random (2 men, 2 kings)",H1 vs H4,H1,H4,H1,White wins,25,1008.1,414.2,2.62,7.0,64.3,84.8,11104,4134,1796,466,870,43,1.9,heuristics_competition,1,1,0.1,20
+18,"Random (2 men, 2 kings)",H1 vs H4,H4,H1,Draw,Draw,60,663.9,2018.1,4.3,6.7,93.4,100.0,12571,26621,6354,28296,2831,14001,5.8,heuristics_competition,1,1,0.1,20
+19,"Random (2 men, 2 kings)",H2 vs H3,H2,H3,Draw,Draw,41,1250.1,800.6,3.43,3.55,95.3,100.1,24098,14028,3154,1345,1561,175,4.0,heuristics_competition,1,1,0.1,20
+20,"Random (2 men, 2 kings)",H2 vs H3,H3,H2,H2,Black wins,18,932.6,1206.6,4.11,5.56,66.7,63.3,3934,6252,3867,3586,2317,1761,1.2,heuristics_competition,1,1,0.1,20
+21,"Random (2 men, 2 kings)",H2 vs H4,H2,H4,H2,White wins,15,726.1,324.7,2.38,2.29,51.8,71.5,5103,2039,608,240,234,43,0.9,heuristics_competition,1,1,0.1,20
+22,"Random (2 men, 2 kings)",H2 vs H4,H4,H2,Draw,Draw,52,492.1,1997.9,3.08,5.42,92.4,100.1,10994,33567,1629,11065,367,3916,5.0,heuristics_competition,1,1,0.1,20
+23,"Random (2 men, 2 kings)",H3 vs H4,H3,H4,Draw,Draw,56,629.4,496.1,2.54,3.07,92.9,96.7,19644,12048,800,1109,25,175,5.3,heuristics_competition,1,1,0.1,20
+24,"Random (2 men, 2 kings)",H3 vs H4,H4,H3,H4,White wins,15,257.0,685.7,1.88,3.14,75.2,85.8,2653,4251,97,455,0,49,1.2,heuristics_competition,1,1,0.1,20
+25,"Random (8 men, 4 kings)",H1 vs H2,H1,H2,Draw,Draw,68,1736.9,1232.8,3.94,3.65,82.4,91.2,44452,39779,8466,5640,3051,2449,5.9,heuristics_competition,1,1,0.1,20
+26,"Random (8 men, 4 kings)",H1 vs H2,H2,H1,Draw,Draw,60,1243.6,1735.2,3.53,4.6,76.7,86.7,30095,37169,6850,11411,2850,4621,4.9,heuristics_competition,1,1,0.1,20
+27,"Random (8 men, 4 kings)",H1 vs H3,H1,H3,Draw,Draw,62,1362.8,898.2,3.81,3.94,77.5,90.4,30417,18754,11115,6191,4494,2550,5.2,heuristics_competition,1,1,0.1,20
+28,"Random (8 men, 4 kings)",H1 vs H3,H3,H1,H1,Black wins,36,419.9,913.6,4.89,3.17,56.3,69.4,6648,17452,926,2144,258,757,2.3,heuristics_competition,1,1,0.1,20
+29,"Random (8 men, 4 kings)",H1 vs H4,H1,H4,Draw,Draw,68,1489.4,557.5,4.88,3.5,76.5,85.4,23480,13268,24036,5215,12060,2327,5.5,heuristics_competition,1,1,0.1,20
+30,"Random (8 men, 4 kings)",H1 vs H4,H4,H1,Draw,Draw,62,461.3,1477.2,2.58,3.65,80.7,87.1,11748,41419,1028,6853,154,2846,5.2,heuristics_competition,1,1,0.1,20
+31,"Random (8 men, 4 kings)",H2 vs H3,H2,H3,H2,White wins,55,1119.2,786.7,3.36,5.41,68.5,86.1,24858,16212,6432,3812,2656,1314,4.2,heuristics_competition,1,1,0.1,20
+32,"Random (8 men, 4 kings)",H2 vs H3,H3,H2,H2,Black wins,34,459.6,850.2,2.35,3.18,58.9,70.6,6562,15138,1087,2024,406,656,2.2,heuristics_competition,1,1,0.1,20
+33,"Random (8 men, 4 kings)",H2 vs H4,H2,H4,Draw,Draw,61,1036.4,420.0,2.68,2.97,77.5,86.9,30353,10249,3713,1736,1574,384,5.0,heuristics_competition,1,1,0.1,20
+34,"Random (8 men, 4 kings)",H2 vs H4,H4,H2,H2,Black wins,28,239.9,758.4,1.86,2.93,50.1,59.8,2946,10827,361,1375,55,410,1.5,heuristics_competition,1,1,0.1,20
+35,"Random (8 men, 4 kings)",H3 vs H4,H3,H4,Draw,Draw,56,605.9,304.1,3.07,1.96,78.6,86.1,13859,9908,2305,392,766,13,4.6,heuristics_competition,1,1,0.1,20
+36,"Random (8 men, 4 kings)",H3 vs H4,H4,H3,H3,Black wins,34,301.6,421.6,4.88,2.47,59.8,64.7,4452,7393,492,795,40,257,2.1,heuristics_competition,1,1,0.1,20
+37,"Random (3 men, 4 kings)",H1 vs H2,H1,H2,H1,White wins,17,706.6,1063.8,2.89,3.5,59.3,75.0,7204,6994,539,1320,157,458,1.1,heuristics_competition,1,1,0.1,20
+38,"Random (3 men, 4 kings)",H1 vs H2,H2,H1,Draw,Draw,68,1474.5,1819.1,4.26,5.24,94.2,97.1,35728,35581,15158,20385,6784,9722,6.5,heuristics_competition,1,1,0.1,20
+39,"Random (3 men, 4 kings)",H1 vs H3,H1,H3,H1,White wins,19,816.6,497.9,3.1,5.56,70.1,66.7,9562,3118,969,1008,254,41,1.3,heuristics_competition,1,1,0.1,20
+40,"Random (3 men, 4 kings)",H1 vs H3,H3,H1,Draw,Draw,49,473.1,1817.6,2.0,4.5,96.2,91.7,16189,30478,385,6467,0,2697,4.6,heuristics_competition,1,1,0.1,20
+41,"Random (3 men, 4 kings)",H1 vs H4,H1,H4,Draw,Draw,53,1478.4,474.9,3.74,2.69,96.3,88.6,37223,10544,4515,831,1846,92,4.9,heuristics_competition,1,1,0.1,20
+42,"Random (3 men, 4 kings)",H1 vs H4,H4,H1,Draw,Draw,49,286.6,1763.5,2.04,4.04,96.3,91.7,9371,28654,190,5972,0,2949,4.6,heuristics_competition,1,1,0.1,20
+43,"Random (3 men, 4 kings)",H2 vs H3,H2,H3,Draw,Draw,58,1378.6,826.8,3.76,3.72,89.7,93.2,33772,17965,6669,4086,3064,1491,5.3,heuristics_competition,1,1,0.1,20
+44,"Random (3 men, 4 kings)",H2 vs H3,H3,H2,Draw,Draw,58,636.7,1885.6,2.48,4.07,93.2,89.7,19365,36705,974,7905,224,3413,5.3,heuristics_competition,1,1,0.1,20
+45,"Random (3 men, 4 kings)",H2 vs H4,H2,H4,H2,White wins,13,718.3,196.0,2.86,1.5,71.5,66.8,6243,1180,380,135,80,37,0.9,heuristics_competition,1,1,0.1,20
+46,"Random (3 men, 4 kings)",H2 vs H4,H4,H2,Draw,Draw,62,537.3,1876.7,3.52,5.0,96.9,94.3,14142,33556,2634,16976,997,7675,5.9,heuristics_competition,1,1,0.1,20
+47,"Random (3 men, 4 kings)",H3 vs H4,H3,H4,H3,White wins,15,297.4,137.6,2.62,1.29,65.1,42.9,3091,1124,180,59,4,0,0.8,heuristics_competition,1,1,0.1,20
+48,"Random (3 men, 4 kings)",H3 vs H4,H4,H3,H4,White wins,15,204.4,237.3,2.5,1.29,66.3,42.9,2070,1758,125,144,4,12,0.8,heuristics_competition,1,1,0.1,20
+49,"Random (4 men, 3 kings)",H1 vs H2,H1,H2,Draw,Draw,50,1848.8,1913.5,5.24,5.72,96.0,100.1,27293,25630,15215,17004,7126,8015,4.9,heuristics_competition,1,1,0.1,20
+50,"Random (4 men, 3 kings)",H1 vs H2,H2,H1,Draw,Draw,48,1433.8,1514.0,3.42,3.96,100.1,95.9,30922,29842,3129,4585,938,1739,4.7,heuristics_competition,1,1,0.1,20
+51,"Random (4 men, 3 kings)",H1 vs H3,H1,H3,H1,White wins,23,1271.8,546.5,4.33,3.0,85.7,91.0,12944,6578,2104,393,608,14,2.0,heuristics_competition,1,1,0.1,20
+52,"Random (4 men, 3 kings)",H1 vs H3,H3,H1,H1,Black wins,14,486.7,898.4,3.14,3.57,85.8,64.5,3939,5673,273,939,26,348,1.1,heuristics_competition,1,1,0.1,20
+53,"Random (4 men, 3 kings)",H1 vs H4,H1,H4,H1,White wins,15,838.5,413.9,3.5,3.29,52.7,85.8,5139,2601,1580,468,617,157,1.0,heuristics_competition,1,1,0.1,20
+54,"Random (4 men, 3 kings)",H1 vs H4,H4,H1,Draw,Draw,54,475.9,1443.1,3.04,3.33,96.4,96.3,11184,37678,1089,4184,231,1892,5.2,heuristics_competition,1,1,0.1,20
+55,"Random (4 men, 3 kings)",H2 vs H3,H2,H3,H2,White wins,15,1213.0,479.1,4.38,2.71,82.6,71.5,8492,3373,1361,318,388,66,1.2,heuristics_competition,1,1,0.1,20
+56,"Random (4 men, 3 kings)",H2 vs H3,H3,H2,H2,Black wins,14,485.7,839.7,3.14,3.29,85.8,65.1,3933,5339,272,843,26,304,1.1,heuristics_competition,1,1,0.1,20
+57,"Random (4 men, 3 kings)",H2 vs H4,H2,H4,H4,Black wins,28,1209.8,405.2,3.79,3.29,71.5,78.8,12095,4962,4047,1270,1976,617,2.1,heuristics_competition,1,1,0.1,20
+58,"Random (4 men, 3 kings)",H2 vs H4,H4,H2,H2,Black wins,24,422.2,1072.1,2.92,3.25,83.4,83.4,4217,13421,543,1430,103,485,2.0,heuristics_competition,1,1,0.1,20
+59,"Random (4 men, 3 kings)",H3 vs H4,H3,H4,Draw,Draw,56,1070.0,655.4,4.36,3.93,92.9,100.3,17611,12473,9598,4908,4042,1907,5.4,heuristics_competition,1,1,0.1,20
+60,"Random (4 men, 3 kings)",H3 vs H4,H4,H3,H4,White wins,19,247.1,569.9,2.3,8.56,64.8,82.2,2669,4594,253,893,58,169,1.4,heuristics_competition,1,1,0.1,20
+61,"Random (6 men, 3 kings)",H1 vs H2,H1,H2,Draw,Draw,76,1481.4,1717.3,3.39,4.18,84.3,89.5,49380,46003,8942,11869,3821,4813,6.6,heuristics_competition,1,1,0.1,20
+62,"Random (6 men, 3 kings)",H1 vs H2,H2,H1,H2,White wins,51,988.0,1665.4,3.15,4.96,73.7,88.0,21789,27300,4436,10038,1970,4685,4.1,heuristics_competition,1,1,0.1,20
+63,"Random (6 men, 3 kings)",H1 vs H3,H1,H3,H1,White wins,21,543.8,194.0,2.36,6.4,52.3,43.1,6649,2161,726,203,283,5,1.0,heuristics_competition,1,1,0.1,20
+64,"Random (6 men, 3 kings)",H1 vs H3,H3,H1,H3,White wins,25,350.6,1078.8,2.31,7.42,60.2,70.3,4522,9744,773,2515,363,688,1.6,heuristics_competition,1,1,0.1,20
+65,"Random (6 men, 3 kings)",H1 vs H4,H1,H4,H1,White wins,51,1132.7,392.6,2.85,2.68,80.8,88.1,29521,8649,3424,857,1324,197,4.3,heuristics_competition,1,1,0.1,20
+66,"Random (6 men, 3 kings)",H1 vs H4,H4,H1,Draw,Draw,65,453.1,1483.8,3.03,4.69,88.3,91.1,11404,30664,3172,14759,1033,6444,5.8,heuristics_competition,1,1,0.1,20
+67,"Random (6 men, 3 kings)",H2 vs H3,H2,H3,Draw,Draw,74,1470.4,770.6,4.73,3.65,89.5,92.0,32078,22466,18053,5617,7587,1810,6.7,heuristics_competition,1,1,0.1,20
+68,"Random (6 men, 3 kings)",H2 vs H3,H3,H2,Draw,Draw,76,799.7,1346.3,3.39,3.74,92.2,92.1,22585,42827,5070,8264,1921,3590,7.0,heuristics_competition,1,1,0.1,20
+69,"Random (6 men, 3 kings)",H2 vs H4,H2,H4,H2,White wins,23,522.2,207.0,2.17,1.91,67.1,76.9,6650,2218,600,163,155,8,1.7,heuristics_competition,1,1,0.1,20
+70,"Random (6 men, 3 kings)",H2 vs H4,H4,H2,H4,White wins,55,327.9,1552.4,2.54,4.78,82.6,89.1,9509,29158,881,8137,140,3184,4.7,heuristics_competition,1,1,0.1,20
+71,"Random (6 men, 3 kings)",H3 vs H4,H3,H4,H4,Black wins,50,541.5,308.7,4.56,2.56,80.7,78.0,12597,7898,1684,624,458,117,4.0,heuristics_competition,1,1,0.1,20
+72,"Random (6 men, 3 kings)",H3 vs H4,H4,H3,H4,White wins,27,199.5,556.7,2.07,6.92,73.6,73.1,3687,4943,152,1562,15,391,2.0,heuristics_competition,1,1,0.1,20
+73,"Random (6 men, 4 kings)",H1 vs H2,H1,H2,Draw,Draw,56,1645.2,1047.2,4.43,3.11,92.9,89.3,33712,31823,6823,2943,2364,945,5.1,heuristics_competition,1,1,0.1,20
+74,"Random (6 men, 4 kings)",H1 vs H2,H2,H1,Draw,Draw,76,1765.4,1548.8,4.71,3.82,89.5,84.3,43558,47373,14273,11763,6301,5370,6.6,heuristics_competition,1,1,0.1,20
+75,"Random (6 men, 4 kings)",H1 vs H3,H1,H3,H1,White wins,33,1303.1,595.9,4.29,2.56,81.7,68.8,18511,7629,3959,1333,1469,446,2.5,heuristics_competition,1,1,0.1,20
+76,"Random (6 men, 4 kings)",H1 vs H3,H3,H1,H1,Black wins,24,478.7,799.2,6.75,2.25,68.5,58.4,4938,9527,777,1127,81,427,1.5,heuristics_competition,1,1,0.1,20
+77,"Random (6 men, 4 kings)",H1 vs H4,H1,H4,H4,Black wins,54,1667.7,437.4,6.74,2.81,82.2,74.6,26510,9100,14305,2530,6766,1116,4.2,heuristics_competition,1,1,0.1,20
+78,"Random (6 men, 4 kings)",H1 vs H4,H4,H1,H1,Black wins,18,218.1,413.6,7.22,1.11,47.0,33.4,1486,4064,439,426,21,166,0.7,heuristics_competition,1,1,0.1,20
+79,"Random (6 men, 4 kings)",H2 vs H3,H2,H3,Draw,Draw,77,1468.7,854.9,4.33,3.63,92.4,89.5,43627,24083,12299,5665,5250,2043,7.0,heuristics_competition,1,1,0.1,20
+80,"Random (6 men, 4 kings)",H2 vs H3,H3,H2,H2,Black wins,26,468.8,556.1,2.92,1.85,77.0,54.0,5740,7850,649,678,160,194,1.7,heuristics_competition,1,1,0.1,20
+81,"Random (6 men, 4 kings)",H2 vs H4,H2,H4,H2,White wins,23,775.8,206.6,3.25,5.73,57.5,47.1,7622,2030,1611,318,560,71,1.2,heuristics_competition,1,1,0.1,20
+82,"Random (6 men, 4 kings)",H2 vs H4,H4,H2,H2,Black wins,18,213.6,382.7,7.22,1.22,47.0,33.4,1464,3590,432,408,21,129,0.7,heuristics_competition,1,1,0.1,20
+83,"Random (6 men, 4 kings)",H3 vs H4,H3,H4,Draw,Draw,58,760.5,350.0,3.45,2.24,93.2,93.2,17519,11436,2687,497,752,11,5.4,heuristics_competition,1,1,0.1,20
+84,"Random (6 men, 4 kings)",H3 vs H4,H4,H3,H3,Black wins,20,282.5,311.3,2.3,1.9,60.1,48.7,2434,3055,339,433,107,212,1.1,heuristics_competition,1,1,0.1,20
+85,"Random (2 men, 3 kings)",H1 vs H2,H1,H2,Draw,Draw,41,1170.8,1294.8,2.81,3.05,95.3,100.1,29481,25448,1247,1514,173,251,4.0,heuristics_competition,1,1,0.1,20
+86,"Random (2 men, 3 kings)",H1 vs H2,H2,H1,Draw,Draw,53,1302.6,2280.0,2.93,4.31,92.6,96.3,34418,40148,2977,7795,1278,3958,5.0,heuristics_competition,1,1,0.1,20
+87,"Random (2 men, 3 kings)",H1 vs H3,H1,H3,H1,White wins,9,648.8,459.0,1.8,14.5,60.1,80.1,4241,1759,220,158,64,2,0.6,heuristics_competition,1,1,0.1,20
+88,"Random (2 men, 3 kings)",H1 vs H3,H3,H1,Draw,Draw,48,748.1,2564.8,2.79,4.96,91.7,100.0,17347,43342,1228,9397,251,3526,4.6,heuristics_competition,1,1,0.1,20
+89,"Random (2 men, 3 kings)",H1 vs H4,H1,H4,Draw,Draw,50,1570.4,566.5,3.72,3.0,96.0,100.1,35418,12044,4830,782,2482,83,4.9,heuristics_competition,1,1,0.1,20
+90,"Random (2 men, 3 kings)",H1 vs H4,H4,H1,Draw,Draw,48,445.5,2557.2,2.71,4.96,91.8,100.0,11099,43045,498,9659,20,3828,4.6,heuristics_competition,1,1,0.1,20
+91,"Random (2 men, 3 kings)",H2 vs H3,H2,H3,Draw,Draw,49,1349.9,809.8,2.92,2.92,96.0,95.9,35379,16877,2071,934,557,80,4.7,heuristics_competition,1,1,0.1,20
+92,"Random (2 men, 3 kings)",H2 vs H3,H3,H2,Draw,Draw,48,759.1,2056.4,2.79,4.96,91.7,100.0,16789,32443,1937,9985,743,4304,4.6,heuristics_competition,1,1,0.1,20
+93,"Random (2 men, 3 kings)",H2 vs H4,H2,H4,H2,White wins,13,936.1,462.7,2.43,10.83,71.5,87.1,7275,2060,489,320,104,73,1.0,heuristics_competition,1,1,0.1,20
+94,"Random (2 men, 3 kings)",H2 vs H4,H4,H2,Draw,Draw,48,440.7,1926.5,1.96,4.58,91.8,100.0,11137,28518,485,9682,27,4731,4.6,heuristics_competition,1,1,0.1,20
+95,"Random (2 men, 3 kings)",H3 vs H4,H3,H4,H3,White wins,21,516.0,461.6,2.18,2.7,81.9,90.1,6216,3895,284,317,39,79,1.8,heuristics_competition,1,1,0.1,20
+96,"Random (2 men, 3 kings)",H3 vs H4,H4,H3,Draw,Draw,55,388.4,827.7,1.96,3.11,96.7,100.1,11981,20876,261,1075,0,180,5.4,heuristics_competition,1,1,0.1,20
+97,"Random (9 men, 1 kings)",H1 vs H2,H1,H2,Draw,Draw,54,1347.5,1272.1,4.04,3.81,85.2,89.0,29404,28587,6941,5489,2575,1860,4.7,heuristics_competition,1,1,0.1,20
+98,"Random (9 men, 1 kings)",H1 vs H2,H2,H1,H1,Black wins,24,902.2,767.0,3.25,3.0,75.0,58.5,9887,8758,1388,1218,355,307,1.6,heuristics_competition,1,1,0.1,20
+99,"Random (9 men, 1 kings)",H1 vs H3,H1,H3,Draw,Draw,77,1589.2,759.2,3.92,3.55,89.8,92.2,52413,23470,10069,5245,3899,1985,7.0,heuristics_competition,1,1,0.1,20
+100,"Random (9 men, 1 kings)",H1 vs H3,H3,H1,H1,Black wins,24,355.2,724.8,2.42,2.83,66.7,58.7,4216,9590,463,1047,91,263,1.5,heuristics_competition,1,1,0.1,20
+101,"Random (9 men, 1 kings)",H1 vs H4,H1,H4,Draw,Draw,59,1684.6,341.1,4.53,2.41,93.4,89.8,35408,11303,10206,547,4256,27,5.4,heuristics_competition,1,1,0.1,20
+102,"Random (9 men, 1 kings)",H1 vs H4,H4,H1,H1,Black wins,32,323.2,1005.1,5.69,2.81,78.8,68.8,4515,15250,718,1871,93,656,2.4,heuristics_competition,1,1,0.1,20
+103,"Random (9 men, 1 kings)",H2 vs H3,H2,H3,Draw,Draw,77,1885.1,619.1,4.23,2.18,92.3,89.5,47892,24607,10953,1147,5626,154,7.0,heuristics_competition,1,1,0.1,20
+104,"Random (9 men, 1 kings)",H2 vs H3,H3,H2,H2,Black wins,28,409.8,706.4,2.57,2.86,71.5,65.5,5675,11527,631,1112,125,318,1.9,heuristics_competition,1,1,0.1,20
+105,"Random (9 men, 1 kings)",H2 vs H4,H2,H4,Draw,Draw,60,1677.6,362.9,4.57,2.33,93.4,86.8,35844,11204,8349,646,3397,30,5.4,heuristics_competition,1,1,0.1,20
+106,"Random (9 men, 1 kings)",H2 vs H4,H4,H2,H2,Black wins,20,251.3,743.7,7.1,2.8,74.5,58.4,2473,7107,332,874,0,283,1.3,heuristics_competition,1,1,0.1,20
+107,"Random (9 men, 1 kings)",H3 vs H4,H3,H4,H3,White wins,33,415.1,258.9,2.71,2.06,74.5,75.1,7733,4613,622,241,101,9,2.5,heuristics_competition,1,1,0.1,20
+108,"Random (9 men, 1 kings)",H3 vs H4,H4,H3,H3,Black wins,20,303.4,211.0,12.4,1.8,67.4,43.0,2028,2454,1005,202,69,29,1.1,heuristics_competition,1,1,0.1,20
+109,"Random (5 men, 2 kings)",H1 vs H2,H1,H2,Draw,Draw,62,1589.5,1564.4,4.65,4.74,93.6,93.6,37742,38802,9087,8006,2999,2457,5.8,heuristics_competition,1,1,0.1,20
+110,"Random (5 men, 2 kings)",H1 vs H2,H2,H1,H2,White wins,21,889.2,1170.6,3.45,8.7,72.8,81.9,8889,9705,1332,1794,360,515,1.6,heuristics_competition,1,1,0.1,20
+111,"Random (5 men, 2 kings)",H1 vs H3,H1,H3,Draw,Draw,55,1322.3,734.6,3.68,3.48,89.3,96.4,32769,16651,5254,2432,1882,650,5.1,heuristics_competition,1,1,0.1,20
+112,"Random (5 men, 2 kings)",H1 vs H3,H3,H1,H1,Black wins,40,683.3,1434.0,3.5,4.55,85.1,83.5,11655,20998,2143,6413,588,2536,3.4,heuristics_competition,1,1,0.1,20
+113,"Random (5 men, 2 kings)",H1 vs H4,H1,H4,Draw,Draw,51,1217.2,391.4,2.88,2.92,88.5,96.1,28324,9164,2883,621,1065,55,4.7,heuristics_competition,1,1,0.1,20
+114,"Random (5 men, 2 kings)",H1 vs H4,H4,H1,H1,Black wins,22,293.2,989.5,2.27,3.27,81.9,70.3,3380,10444,231,1219,27,382,1.7,heuristics_competition,1,1,0.1,20
+115,"Random (5 men, 2 kings)",H2 vs H3,H2,H3,H2,White wins,41,1095.8,791.1,3.38,6.2,80.9,92.3,20684,11853,2922,2143,1068,436,3.5,heuristics_competition,1,1,0.1,20
+116,"Random (5 men, 2 kings)",H2 vs H3,H3,H2,H3,White wins,19,436.4,1190.7,3.2,3.89,73.3,88.9,4544,9481,390,1254,42,349,1.5,heuristics_competition,1,1,0.1,20
+117,"Random (5 men, 2 kings)",H2 vs H4,H2,H4,H2,White wins,19,810.0,441.0,3.3,4.0,62.8,89.0,7172,3280,1142,726,371,243,1.4,heuristics_competition,1,1,0.1,20
+118,"Random (5 men, 2 kings)",H2 vs H4,H4,H2,H2,Black wins,20,238.0,804.6,2.1,2.5,70.1,60.0,2663,7358,140,929,3,258,1.3,heuristics_competition,1,1,0.1,20
+119,"Random (5 men, 2 kings)",H3 vs H4,H3,H4,H3,White wins,15,342.0,378.7,3.5,10.0,57.3,74.1,2446,1944,458,677,142,246,1.0,heuristics_competition,1,1,0.1,20
+120,"Random (5 men, 2 kings)",H3 vs H4,H4,H3,Draw,Draw,58,461.8,634.1,2.9,2.55,93.2,100.1,11541,20688,949,798,201,57,5.6,heuristics_competition,1,1,0.1,20
+121,"Random (2 men, 4 kings)",H1 vs H2,H1,H2,Draw,Draw,54,2291.6,1499.8,4.7,3.37,92.6,92.6,43168,34061,10187,5580,4218,2714,5.0,heuristics_competition,1,1,0.1,20
+122,"Random (2 men, 4 kings)",H1 vs H2,H2,H1,Draw,Draw,47,1442.0,1355.0,3.67,3.39,100.1,95.7,31907,28726,2590,3140,782,1203,4.6,heuristics_competition,1,1,0.1,20
+123,"Random (2 men, 4 kings)",H1 vs H3,H1,H3,Draw,Draw,49,1295.4,549.7,3.48,2.79,96.1,95.9,31796,14688,2931,747,997,66,4.7,heuristics_competition,1,1,0.1,20
+124,"Random (2 men, 4 kings)",H1 vs H3,H3,H1,H1,Black wins,14,546.9,940.9,2.71,3.29,71.5,64.4,3106,6347,459,821,166,307,1.0,heuristics_competition,1,1,0.1,20
+125,"Random (2 men, 4 kings)",H1 vs H4,H1,H4,H1,White wins,17,1241.2,266.5,3.89,1.88,88.6,75.1,11083,2450,1211,109,519,0,1.4,heuristics_competition,1,1,0.1,20
+126,"Random (2 men, 4 kings)",H1 vs H4,H4,H1,H1,Black wins,12,304.0,531.0,2.67,2.33,83.5,36.0,1977,3032,127,362,13,119,0.7,heuristics_competition,1,1,0.1,20
+127,"Random (2 men, 4 kings)",H2 vs H3,H2,H3,Draw,Draw,60,1713.6,1016.7,5.0,4.1,93.4,93.4,28757,20835,18683,7379,8840,2953,5.6,heuristics_competition,1,1,0.1,20
+128,"Random (2 men, 4 kings)",H2 vs H3,H3,H2,Draw,Draw,48,635.7,997.0,3.29,2.79,103.5,95.9,12906,21489,1280,2273,305,879,4.8,heuristics_competition,1,1,0.1,20
+129,"Random (2 men, 4 kings)",H2 vs H4,H2,H4,H2,White wins,25,1218.5,340.8,3.54,2.33,92.4,83.5,16236,4115,1295,332,468,61,2.2,heuristics_competition,1,1,0.1,20
+130,"Random (2 men, 4 kings)",H2 vs H4,H4,H2,H2,Black wins,12,358.0,435.8,10.5,1.83,90.0,37.0,1976,2675,336,208,2,50,0.8,heuristics_competition,1,1,0.1,20
+131,"Random (2 men, 4 kings)",H3 vs H4,H3,H4,H4,Black wins,22,530.5,265.3,7.36,1.55,74.1,63.7,5001,3000,667,210,127,54,1.5,heuristics_competition,1,1,0.1,20
+132,"Random (2 men, 4 kings)",H3 vs H4,H4,H3,H3,Black wins,16,318.8,311.9,8.75,1.62,77.3,43.0,2419,2395,264,187,14,61,1.0,heuristics_competition,1,1,0.1,20
+133,"Random (10 men, 2 kings)",H1 vs H2,H1,H2,Draw,Draw,65,1222.3,1234.1,4.24,3.62,94.0,78.2,40915,28099,6272,6843,1628,2232,5.6,heuristics_competition,1,1,0.1,20
+134,"Random (10 men, 2 kings)",H1 vs H2,H2,H1,Draw,Draw,79,1410.7,1246.0,3.98,3.28,92.5,79.5,45365,43359,9158,7328,3434,2353,6.8,heuristics_competition,1,1,0.1,20
+135,"Random (10 men, 2 kings)",H1 vs H3,H1,H3,Draw,Draw,73,1261.2,721.4,3.95,3.08,91.9,83.4,44887,17681,6601,4648,2976,2168,6.4,heuristics_competition,1,1,0.1,20
+136,"Random (10 men, 2 kings)",H1 vs H3,H3,H1,H1,Black wins,30,435.7,791.5,2.93,3.0,80.1,60.3,7138,11743,503,1462,56,397,2.1,heuristics_competition,1,1,0.1,20
+137,"Random (10 men, 2 kings)",H1 vs H4,H1,H4,H1,White wins,41,953.6,240.2,4.0,1.85,79.3,60.1,20824,4597,2611,396,542,36,2.9,heuristics_competition,1,1,0.1,20
+138,"Random (10 men, 2 kings)",H1 vs H4,H4,H1,H1,Black wins,36,115.8,294.7,1.94,2.5,87.2,109.9,2904,5503,145,649,1,100,4.0,heuristics_competition,1,1,0.1,20
+139,"Random (10 men, 2 kings)",H2 vs H3,H2,H3,Draw,Draw,78,1359.2,715.8,4.97,3.44,93.8,82.6,30159,17824,18902,8885,8818,3943,6.9,heuristics_competition,1,1,0.1,20
+140,"Random (10 men, 2 kings)",H2 vs H3,H3,H2,H2,Black wins,30,434.5,676.1,2.93,3.0,80.1,60.4,7104,10311,503,1144,57,313,2.1,heuristics_competition,1,1,0.1,20
+141,"Random (10 men, 2 kings)",H2 vs H4,H2,H4,H2,White wins,33,774.2,172.6,3.94,1.31,71.6,45.3,13382,2629,2028,243,497,52,1.9,heuristics_competition,1,1,0.1,20
+142,"Random (10 men, 2 kings)",H2 vs H4,H4,H2,H2,Black wins,30,288.9,629.5,3.07,2.87,80.1,53.5,4402,9202,414,1421,16,397,2.0,heuristics_competition,1,1,0.1,20
+143,"Random (10 men, 2 kings)",H3 vs H4,H3,H4,H3,White wins,33,486.6,219.8,3.71,1.75,87.7,52.6,8848,3077,1180,412,332,121,2.3,heuristics_competition,1,1,0.1,20
+144,"Random (10 men, 2 kings)",H3 vs H4,H4,H3,H3,Black wins,36,347.6,367.2,3.39,2.5,83.4,55.8,5792,6561,717,874,75,228,2.5,heuristics_competition,1,1,0.1,20
+145,"Random (10 men, 3 kings)",H1 vs H2,H1,H2,Draw,Draw,81,1615.7,1300.9,4.44,3.88,92.7,87.5,52806,41742,12993,11267,5075,4705,7.3,heuristics_competition,1,1,0.1,20
+146,"Random (10 men, 3 kings)",H1 vs H2,H2,H1,H2,White wins,29,590.3,941.6,2.93,4.0,66.7,71.5,11785,12661,1826,2958,507,706,2.0,heuristics_competition,1,1,0.1,20
+147,"Random (10 men, 3 kings)",H1 vs H3,H1,H3,H1,White wins,41,978.8,563.7,3.57,5.5,76.2,86.1,22333,10943,3481,1486,1055,341,3.3,heuristics_competition,1,1,0.1,20
+148,"Random (10 men, 3 kings)",H1 vs H3,H3,H1,H1,Black wins,22,206.6,435.7,5.91,2.82,57.5,63.7,3428,9414,447,771,11,112,1.3,heuristics_competition,1,1,0.1,20
+149,"Random (10 men, 3 kings)",H1 vs H4,H1,H4,H1,White wins,33,854.8,254.4,4.29,2.81,79.0,81.4,16676,4677,2597,556,461,71,2.6,heuristics_competition,1,1,0.1,20
+150,"Random (10 men, 3 kings)",H1 vs H4,H4,H1,H1,Black wins,30,299.7,754.3,2.47,3.67,73.4,65.5,4254,12744,829,3189,278,1571,2.1,heuristics_competition,1,1,0.1,20
+151,"Random (10 men, 3 kings)",H2 vs H3,H2,H3,Draw,Draw,61,1231.5,762.2,3.94,3.4,90.4,90.1,35451,15993,6657,4795,2651,2051,5.5,heuristics_competition,1,1,0.1,20
+152,"Random (10 men, 3 kings)",H2 vs H3,H3,H2,H2,Black wins,22,232.0,391.7,1.64,2.91,63.7,63.7,4085,8614,201,596,11,64,1.4,heuristics_competition,1,1,0.1,20
+153,"Random (10 men, 3 kings)",H2 vs H4,H2,H4,H2,White wins,27,588.2,170.3,3.71,2.46,71.5,77.1,10851,3384,1557,308,158,11,2.0,heuristics_competition,1,1,0.1,20
+154,"Random (10 men, 3 kings)",H2 vs H4,H4,H2,H2,Black wins,22,131.5,392.3,5.64,2.73,57.6,63.7,2119,8365,375,648,1,94,1.3,heuristics_competition,1,1,0.1,20
+155,"Random (10 men, 3 kings)",H3 vs H4,H3,H4,Draw,Draw,71,603.5,418.4,2.81,2.8,89.0,94.4,21620,14313,2171,891,472,45,6.5,heuristics_competition,1,1,0.1,20
+156,"Random (10 men, 3 kings)",H3 vs H4,H4,H3,Draw,Draw,79,471.2,823.8,3.1,3.74,92.6,89.8,16370,24025,2707,7438,819,3036,7.2,heuristics_competition,1,1,0.1,20
+157,"Random (8 men, 3 kings)",H1 vs H2,H1,H2,Draw,Draw,52,1315.3,1202.8,3.65,4.0,92.4,96.2,29891,30489,5602,3891,2310,1716,4.9,heuristics_competition,1,1,0.1,20
+158,"Random (8 men, 3 kings)",H1 vs H2,H2,H1,H1,Black wins,24,756.8,1119.8,2.67,4.08,66.7,81.7,10217,12435,1379,2355,428,918,1.8,heuristics_competition,1,1,0.1,20
+159,"Random (8 men, 3 kings)",H1 vs H3,H1,H3,H1,White wins,29,913.5,366.7,3.67,2.14,77.4,64.4,16088,5704,2016,508,667,136,2.1,heuristics_competition,1,1,0.1,20
+160,"Random (8 men, 3 kings)",H1 vs H3,H3,H1,H1,Black wins,24,323.3,508.5,2.83,2.83,83.4,53.0,5675,7387,390,847,23,113,1.6,heuristics_competition,1,1,0.1,20
+161,"Random (8 men, 3 kings)",H1 vs H4,H1,H4,Draw,Draw,60,1937.1,298.7,4.63,1.93,93.4,87.0,43158,10310,9516,385,4003,9,5.4,heuristics_competition,1,1,0.1,20
+162,"Random (8 men, 3 kings)",H1 vs H4,H4,H1,H1,Black wins,24,297.8,807.6,3.0,3.83,83.4,59.5,3886,8505,537,2181,200,898,1.7,heuristics_competition,1,1,0.1,20
+163,"Random (8 men, 3 kings)",H2 vs H3,H2,H3,H2,White wins,37,799.7,376.7,3.21,2.39,77.8,72.4,16357,7631,2194,707,738,158,2.8,heuristics_competition,1,1,0.1,20
+164,"Random (8 men, 3 kings)",H2 vs H3,H3,H2,Draw,Draw,54,698.0,1171.1,3.33,3.7,92.7,92.6,15611,27336,2382,5403,717,2434,5.0,heuristics_competition,1,1,0.1,20
+165,"Random (8 men, 3 kings)",H2 vs H4,H2,H4,H2,White wins,15,450.2,187.6,3.38,9.71,69.4,75.0,6110,1582,466,230,92,7,1.1,heuristics_competition,1,1,0.1,20
+166,"Random (8 men, 3 kings)",H2 vs H4,H4,H2,Draw,Draw,54,441.0,1256.5,3.22,3.67,92.7,92.6,9860,30256,1554,5284,430,2186,5.0,heuristics_competition,1,1,0.1,20
+167,"Random (8 men, 3 kings)",H3 vs H4,H3,H4,Draw,Draw,59,1008.9,560.2,4.43,3.59,93.4,93.2,16727,11624,11580,4267,4744,1757,5.5,heuristics_competition,1,1,0.1,20
+168,"Random (8 men, 3 kings)",H3 vs H4,H4,H3,Draw,Draw,54,518.3,602.3,3.56,3.15,92.7,92.7,9157,17226,3051,1676,1268,367,5.0,heuristics_competition,1,1,0.1,20
+169,"Random (8 men, 2 kings)",H1 vs H2,H1,H2,H1,White wins,23,562.0,663.0,3.5,2.82,56.0,54.6,8316,6286,1193,1940,349,829,1.3,heuristics_competition,1,1,0.1,20
+170,"Random (8 men, 2 kings)",H1 vs H2,H2,H1,Draw,Draw,81,1420.3,1746.2,4.68,4.9,97.6,90.0,46175,49200,11718,15723,4528,6408,7.6,heuristics_competition,1,1,0.1,20
+171,"Random (8 men, 2 kings)",H1 vs H3,H1,H3,H3,Black wins,24,761.3,539.1,3.42,3.75,58.4,66.8,7723,5124,3030,1601,1193,591,1.5,heuristics_competition,1,1,0.1,20
+172,"Random (8 men, 2 kings)",H1 vs H3,H3,H1,H3,White wins,31,433.3,1366.4,3.06,4.13,70.7,73.4,7060,14337,1114,4851,441,1896,2.2,heuristics_competition,1,1,0.1,20
+173,"Random (8 men, 2 kings)",H1 vs H4,H1,H4,Draw,Draw,48,1083.5,226.1,4.38,2.21,95.9,87.7,27626,7620,3308,274,495,0,4.4,heuristics_competition,1,1,0.1,20
+174,"Random (8 men, 2 kings)",H1 vs H4,H4,H1,H1,Black wins,14,160.6,937.4,8.29,5.14,32.8,71.3,661,5904,406,1644,15,378,0.7,heuristics_competition,1,1,0.1,20
+175,"Random (8 men, 2 kings)",H2 vs H3,H2,H3,Draw,Draw,80,1237.3,786.2,3.8,3.65,90.0,95.1,43559,25534,8658,3872,3596,1147,7.4,heuristics_competition,1,1,0.1,20
+176,"Random (8 men, 2 kings)",H2 vs H3,H3,H2,H3,White wins,23,305.1,749.0,3.0,3.09,69.7,54.6,4875,6640,456,1746,67,534,1.4,heuristics_competition,1,1,0.1,20
+177,"Random (8 men, 2 kings)",H2 vs H4,H2,H4,H2,White wins,27,671.7,176.6,3.64,1.62,67.6,53.9,10604,2527,1329,171,307,26,1.6,heuristics_competition,1,1,0.1,20
+178,"Random (8 men, 2 kings)",H2 vs H4,H4,H2,H4,White wins,27,198.4,912.8,2.64,6.69,73.4,63.1,3884,9773,214,1711,20,481,1.8,heuristics_competition,1,1,0.1,20
+179,"Random (8 men, 2 kings)",H3 vs H4,H3,H4,Draw,Draw,48,433.6,259.5,2.67,2.21,95.9,87.6,13640,7440,680,314,52,0,4.4,heuristics_competition,1,1,0.1,20
+180,"Random (8 men, 2 kings)",H3 vs H4,H4,H3,H3,Black wins,22,84.3,186.3,1.91,2.45,54.6,54.9,2075,3489,107,259,1,8,1.2,heuristics_competition,1,1,0.1,20
+181,"Random (5 men, 4 kings)",H1 vs H2,H1,H2,H1,White wins,15,804.6,1080.9,3.5,4.14,75.0,71.5,7335,5416,974,1196,377,392,1.1,heuristics_competition,1,1,0.1,20
+182,"Random (5 men, 4 kings)",H1 vs H2,H2,H1,H2,White wins,21,782.2,1469.3,3.0,4.2,63.7,70.0,9259,11233,1139,2273,458,831,1.4,heuristics_competition,1,1,0.1,20
+183,"Random (5 men, 4 kings)",H1 vs H3,H1,H3,H1,White wins,17,709.6,517.8,3.33,3.25,66.7,75.1,7650,3758,794,386,227,48,1.2,heuristics_competition,1,1,0.1,20
+184,"Random (5 men, 4 kings)",H1 vs H3,H3,H1,Draw,Draw,47,522.8,2196.1,2.21,4.52,95.9,100.1,15492,33314,417,7672,10,3689,4.6,heuristics_competition,1,1,0.1,20
+185,"Random (5 men, 4 kings)",H1 vs H4,H1,H4,H1,White wins,31,886.0,325.2,3.44,2.93,76.1,86.8,15589,4979,1570,328,511,29,2.5,heuristics_competition,1,1,0.1,20
+186,"Random (5 men, 4 kings)",H1 vs H4,H4,H1,H4,White wins,35,285.2,1928.6,2.06,7.53,74.2,83.4,5938,24002,328,4988,35,1897,2.8,heuristics_competition,1,1,0.1,20
+187,"Random (5 men, 4 kings)",H2 vs H3,H2,H3,H2,White wins,17,787.1,616.9,3.56,3.62,77.9,87.6,8362,4546,830,394,241,47,1.4,heuristics_competition,1,1,0.1,20
+188,"Random (5 men, 4 kings)",H2 vs H3,H3,H2,Draw,Draw,58,711.6,1734.2,3.72,4.86,100.1,96.6,20082,36440,3062,9003,859,2606,5.7,heuristics_competition,1,1,0.1,20
+189,"Random (5 men, 4 kings)",H2 vs H4,H2,H4,Draw,Draw,55,1053.3,434.3,3.18,3.63,96.5,100.1,36651,10361,2266,1260,658,302,5.4,heuristics_competition,1,1,0.1,20
+190,"Random (5 men, 4 kings)",H2 vs H4,H4,H2,Draw,Draw,51,326.2,1713.7,2.19,4.44,100.1,96.0,10823,31469,309,5089,4,1318,5.0,heuristics_competition,1,1,0.1,20
+191,"Random (5 men, 4 kings)",H3 vs H4,H3,H4,H3,White wins,23,360.1,432.7,2.83,4.09,79.1,100.1,6114,4207,318,653,33,112,2.1,heuristics_competition,1,1,0.1,20
+192,"Random (5 men, 4 kings)",H3 vs H4,H4,H3,H4,White wins,23,228.0,740.0,2.33,4.18,83.5,100.1,3859,6746,214,1251,43,456,2.1,heuristics_competition,1,1,0.1,20
+193,"Random (3 men, 5 kings)",H1 vs H2,H1,H2,Draw,Draw,64,1705.9,1716.2,4.97,5.03,87.5,90.7,26636,28891,23138,20621,11484,9496,5.7,heuristics_competition,1,1,0.1,20
+194,"Random (3 men, 5 kings)",H1 vs H2,H2,H1,H1,Black wins,18,848.1,799.7,7.56,2.33,46.0,46.5,5077,5893,1551,928,808,377,0.8,heuristics_competition,1,1,0.1,20
+195,"Random (3 men, 5 kings)",H1 vs H3,H1,H3,Draw,Draw,51,1380.5,840.9,3.62,3.84,92.5,92.1,32230,12737,4962,4438,1774,1967,4.7,heuristics_competition,1,1,0.1,20
+196,"Random (3 men, 5 kings)",H1 vs H3,H3,H1,Draw,Draw,58,926.1,1624.8,3.9,5.34,86.3,89.8,15256,20380,9148,21959,4145,10854,5.1,heuristics_competition,1,1,0.1,20
+197,"Random (3 men, 5 kings)",H1 vs H4,H1,H4,H4,Black wins,20,905.6,272.6,7.0,2.1,52.8,70.1,6863,2855,991,223,305,53,1.2,heuristics_competition,1,1,0.1,20
+198,"Random (3 men, 5 kings)",H1 vs H4,H4,H1,H1,Black wins,16,81.8,606.5,0.62,2.12,25.1,45.2,724,4039,25,739,0,312,0.6,heuristics_competition,1,1,0.1,20
+199,"Random (3 men, 5 kings)",H2 vs H3,H2,H3,Draw,Draw,58,1619.2,1039.0,5.03,4.41,86.2,96.6,22577,18992,18984,9870,9166,4419,5.3,heuristics_competition,1,1,0.1,20
+200,"Random (3 men, 5 kings)",H2 vs H3,H3,H2,Draw,Draw,50,669.7,1146.5,3.0,2.96,88.1,92.1,14193,30173,1903,2948,408,1147,4.5,heuristics_competition,1,1,0.1,20
+201,"Random (3 men, 5 kings)",H2 vs H4,H2,H4,Draw,Draw,61,1663.6,631.4,4.9,3.83,87.1,96.8,25638,12873,20153,5178,9638,2257,5.6,heuristics_competition,1,1,0.1,20
+202,"Random (3 men, 5 kings)",H2 vs H4,H4,H2,H2,Black wins,16,84.8,573.8,0.62,2.0,25.1,45.9,748,4051,25,656,0,266,0.6,heuristics_competition,1,1,0.1,20
+203,"Random (3 men, 5 kings)",H3 vs H4,H3,H4,Draw,Draw,51,539.9,451.5,1.92,2.68,88.5,92.1,16563,9837,535,790,22,169,4.6,heuristics_competition,1,1,0.1,20
+204,"Random (3 men, 5 kings)",H3 vs H4,H4,H3,H3,Black wins,14,95.9,314.6,0.71,1.86,28.6,57.2,731,2278,28,192,1,38,0.6,heuristics_competition,1,1,0.1,20
+205,"Random (11 men, 2 kings)",H1 vs H2,H1,H2,Draw,Draw,60,1674.2,1166.0,4.63,3.6,83.4,86.7,33806,32026,10052,5626,3781,2311,5.1,heuristics_competition,1,1,0.1,20
+206,"Random (11 men, 2 kings)",H1 vs H2,H2,H1,Draw,Draw,88,1603.1,1426.2,4.43,4.11,88.7,91.0,50992,57854,10820,9732,3868,3214,7.9,heuristics_competition,1,1,0.1,20
+207,"Random (11 men, 2 kings)",H1 vs H3,H1,H3,H1,White wins,27,693.9,263.8,3.57,2.08,57.1,61.6,8642,4858,2129,346,436,36,1.6,heuristics_competition,1,1,0.1,20
+208,"Random (11 men, 2 kings)",H1 vs H3,H3,H1,H1,Black wins,18,59.0,368.6,0.56,3.67,22.3,62.5,1069,6942,34,584,0,31,0.8,heuristics_competition,1,1,0.1,20
+209,"Random (11 men, 2 kings)",H1 vs H4,H1,H4,H1,White wins,37,707.0,276.7,3.11,3.11,54.7,66.8,12831,4215,2031,1378,288,277,2.2,heuristics_competition,1,1,0.1,20
+210,"Random (11 men, 2 kings)",H1 vs H4,H4,H1,H1,Black wins,20,142.0,313.3,7.1,2.3,61.9,40.2,1868,4429,239,547,3,87,1.0,heuristics_competition,1,1,0.1,20
+211,"Random (11 men, 2 kings)",H2 vs H3,H2,H3,H3,Black wins,52,1010.1,516.3,3.62,3.85,65.4,84.8,18416,13548,5916,1997,1511,322,3.9,heuristics_competition,1,1,0.1,20
+212,"Random (11 men, 2 kings)",H2 vs H3,H3,H2,H2,Black wins,18,44.9,295.9,0.56,3.33,22.3,64.3,902,5297,21,470,0,26,0.8,heuristics_competition,1,1,0.1,20
+213,"Random (11 men, 2 kings)",H2 vs H4,H2,H4,H4,Black wins,38,624.9,159.4,6.26,2.58,64.6,72.6,7435,3027,3040,513,796,121,2.6,heuristics_competition,1,1,0.1,20
+214,"Random (11 men, 2 kings)",H2 vs H4,H4,H2,H2,Black wins,32,67.9,344.3,3.69,2.88,64.1,72.3,1150,5631,140,750,5,166,2.2,heuristics_competition,1,1,0.1,20
+215,"Random (11 men, 2 kings)",H3 vs H4,H3,H4,H3,White wins,29,93.7,74.3,1.8,4.71,45.7,74.4,1436,1078,252,149,48,0,1.7,heuristics_competition,1,1,0.1,20
+216,"Random (11 men, 2 kings)",H3 vs H4,H4,H3,H3,Black wins,20,122.2,140.5,7.0,2.0,62.7,40.5,1449,1673,204,207,1,20,1.0,heuristics_competition,1,1,0.1,20
+217,"Random (5 men, 5 kings)",H1 vs H2,H1,H2,H2,Black wins,18,688.0,339.1,3.33,2.78,67.1,78.5,4470,4587,772,186,230,16,1.3,heuristics_competition,1,1,0.1,20
+218,"Random (5 men, 5 kings)",H1 vs H2,H2,H1,H1,Black wins,36,661.9,446.6,3.5,2.39,92.9,91.2,9206,10110,1152,552,313,162,3.3,heuristics_competition,1,1,0.1,20
+219,"Random (5 men, 5 kings)",H1 vs H3,H1,H3,Draw,Draw,48,1803.8,395.5,4.58,2.17,97.0,100.2,29913,13289,6017,369,2922,4,4.7,heuristics_competition,1,1,0.1,20
+220,"Random (5 men, 5 kings)",H1 vs H3,H3,H1,H1,Black wins,12,290.3,478.3,10.67,3.0,55.8,66.7,1510,5510,410,303,11,27,0.7,heuristics_competition,1,1,0.1,20
+221,"Random (5 men, 5 kings)",H1 vs H4,H1,H4,Draw,Draw,48,1992.5,277.3,4.62,2.17,95.9,100.1,33412,8943,5856,241,2054,0,4.7,heuristics_competition,1,1,0.1,20
+222,"Random (5 men, 5 kings)",H1 vs H4,H4,H1,H1,Black wins,22,322.4,922.4,7.27,2.73,79.9,72.8,2819,12808,438,538,3,112,1.7,heuristics_competition,1,1,0.1,20
+223,"Random (5 men, 5 kings)",H2 vs H3,H2,H3,H3,Black wins,20,1596.1,386.3,4.2,2.5,80.0,79.1,10964,4942,2182,391,783,172,1.6,heuristics_competition,1,1,0.1,20
+224,"Random (5 men, 5 kings)",H2 vs H3,H3,H2,H2,Black wins,12,243.0,379.8,2.33,2.83,50.1,66.8,1526,5207,179,172,12,22,0.7,heuristics_competition,1,1,0.1,20
+225,"Random (5 men, 5 kings)",H2 vs H4,H2,H4,Draw,Draw,48,1641.2,261.0,4.33,2.17,95.9,100.3,25725,8428,5242,217,1974,1,4.7,heuristics_competition,1,1,0.1,20
+226,"Random (5 men, 5 kings)",H2 vs H4,H4,H2,H2,Black wins,18,301.0,724.4,3.44,2.78,77.9,66.7,2393,8602,291,324,26,33,1.3,heuristics_competition,1,1,0.1,20
+227,"Random (5 men, 5 kings)",H3 vs H4,H3,H4,H4,Black wins,26,558.1,221.8,6.77,2.15,79.0,84.8,6155,4170,598,110,54,1,2.1,heuristics_competition,1,1,0.1,20
+228,"Random (5 men, 5 kings)",H3 vs H4,H4,H3,Draw,Draw,47,338.7,377.6,2.92,2.17,91.8,95.7,7991,14124,440,406,1,11,4.4,heuristics_competition,1,1,0.1,20
+229,"Random (12 men, 2 kings)",H1 vs H2,H1,H2,H2,Black wins,34,629.0,711.5,5.24,4.41,54.6,76.9,11022,15454,2303,1958,596,297,2.2,heuristics_competition,1,1,0.1,20
+230,"Random (12 men, 2 kings)",H1 vs H2,H2,H1,Draw,Draw,72,1288.9,1388.0,3.67,4.19,83.4,91.7,36276,47527,8054,7315,2786,2116,6.3,heuristics_competition,1,1,0.1,20
+231,"Random (12 men, 2 kings)",H1 vs H3,H1,H3,H1,White wins,41,648.2,366.4,2.76,2.15,69.6,70.1,20214,8256,1633,841,554,261,2.9,heuristics_competition,1,1,0.1,20
+232,"Random (12 men, 2 kings)",H1 vs H3,H3,H1,H1,Black wins,40,418.2,1079.3,2.45,4.65,70.1,90.0,8261,22490,954,3201,248,690,3.2,heuristics_competition,1,1,0.1,20
+233,"Random (12 men, 2 kings)",H1 vs H4,H1,H4,H1,White wins,21,247.1,27.8,2.73,0.7,63.7,40.1,9407,1284,566,55,30,0,1.1,heuristics_competition,1,1,0.1,20
+234,"Random (12 men, 2 kings)",H1 vs H4,H4,H1,Draw,Draw,71,309.6,1257.3,2.36,4.2,83.4,94.3,11777,41567,683,6477,49,2309,6.3,heuristics_competition,1,1,0.1,20
+235,"Random (12 men, 2 kings)",H2 vs H3,H2,H3,H2,White wins,39,739.7,432.6,3.85,2.74,76.0,68.5,18882,8144,2477,1396,609,307,2.8,heuristics_competition,1,1,0.1,20
+236,"Random (12 men, 2 kings)",H2 vs H3,H3,H2,Draw,Draw,89,732.0,1295.6,3.2,4.02,84.5,93.2,23932,51871,5600,8440,2226,3498,7.9,heuristics_competition,1,1,0.1,20
+237,"Random (12 men, 2 kings)",H2 vs H4,H2,H4,H2,White wins,23,409.9,173.4,3.67,6.73,62.3,56.2,9290,2175,1175,393,272,34,1.4,heuristics_competition,1,1,0.1,20
+238,"Random (12 men, 2 kings)",H2 vs H4,H4,H2,H2,Black wins,32,140.5,759.6,1.56,4.44,56.4,75.6,3263,13790,192,1947,11,286,2.1,heuristics_competition,1,1,0.1,20
+239,"Random (12 men, 2 kings)",H3 vs H4,H3,H4,Draw,Draw,74,827.5,557.7,4.76,4.38,92.0,94.7,22023,15055,10517,5698,4863,2244,6.9,heuristics_competition,1,1,0.1,20
+240,"Random (12 men, 2 kings)",H3 vs H4,H4,H3,H3,Black wins,40,278.3,468.1,2.35,2.9,90.1,78.6,7039,10352,689,1600,157,469,3.4,heuristics_competition,1,1,0.1,20

@@ -1,0 +1,6 @@
+time_limit_s,avg_depth,avg_nodes,num_games,experiment,use_quiescence,use_tt
+0.1,4.17,1428.0,5,depth_vs_time,1,1
+0.25,6.32,3341.0,5,depth_vs_time,1,1
+0.5,5.7,9459.0,5,depth_vs_time,1,1
+1.0,6.74,14574.0,5,depth_vs_time,1,1
+2.0,8.19,41552.0,5,depth_vs_time,1,1

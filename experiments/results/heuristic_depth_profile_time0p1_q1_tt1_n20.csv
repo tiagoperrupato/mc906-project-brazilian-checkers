@@ -1,0 +1,5 @@
+heuristic,avg_eval_us,avg_depth,avg_nodes,avg_quiescence_nodes,avg_tt_hits,time_limit_s,num_positions,experiment,use_quiescence,use_tt
+H1,16.75,4.65,596.1,692.2,149.8,0.1,20,heuristic_depth_profile,1,1
+H2,43.91,4.55,496.6,611.5,117.7,0.1,20,heuristic_depth_profile,1,1
+H3,161.97,3.8,243.6,339.1,53.0,0.1,20,heuristic_depth_profile,1,1
+H4,307.94,2.95,125.1,211.8,25.4,0.1,20,heuristic_depth_profile,1,1

@@ -44,9 +44,7 @@ project-1-checkers/
 │   ├── analysis.py
 │   ├── EXPERIMENTS.md
 │   └── results/
-└── docs/
-    ├── Current-Agent-Architecture.md
-    └── Heuristics-and-Search-Deep-Dive.md
+├── requirements.txt
 ```
 
 ## Setup
@@ -130,8 +128,6 @@ python3 main.py --mode human_vs_ai --heuristic h4 --no-quiescence --no-tt
 - `H2`: material + piece-square tables
 - `H3`: positional (mobility, back rank, advancement)
 - `H4`: structural + phase-aware (support/threat/sieve/edge + dynamic weighting + endgame chase)
-
-See deep dive in [`docs/Heuristics-and-Search-Deep-Dive.md`](docs/Heuristics-and-Search-Deep-Dive.md).
 
 ## Experiments
 
